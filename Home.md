@@ -2,4 +2,7 @@ Dobrodošli na kolegij Znanstveno programiranje!
 
 ***
 
-[E-learning](https://elearning.pmfst.unist.hr/course/view.php?id=449)
+Korisni linkovi:
+
+* [E-learning](https://elearning.pmfst.unist.hr/course/view.php?id=449)
+* [Data Science Stack Exchange](https://datascience.stackexchange.com/)
