@@ -19,5 +19,5 @@ Kroz glavno pitanje ove diskusije smo tangencijalno učili. Kad bi naišli na ne
   
 Razgovarali smo o tome kako se spremaju podaci, preko baze podataka ili datoteke, također i preko medija to jest hardvera gdje imamo opciju za spremanje na Cloud ili lokalno.
 
-Objektivistički pristup ovoj diskusiji bilo bi postavljanje pitanja koliko mjesta zauzima podatak, dok smo u subjektivistički pristupu zaključili da je tema diskusije bila zanimljiva, saznali smo i naučili nešto novo i istražili više o svom budućem poslu.
+Objektivistički pristup ovoj diskusiji bilo bi postavljanje pitanja koliko mjesta zauzima podatak, dok smo u subjektivističkom pristupu zaključili da je tema diskusije bila zanimljiva, saznali smo i naučili nešto novo i istražili više o svom budućem poslu.
 > Istražujući pojam indeksiranja, u velikoj većini slučajeva daje se prednost implementaciji više indeksa. Ovisno o memoriji podataka, ako zauzimaju više memorije, tada je prihvatljivije rješenje s više indeksa. Tom implementacijom omogućuje se bolja efikasnost i brže pretraživanje podataka. U slučaju da podaci ne zauzimaju previše memorije, dovoljno je implementirati jedan indeks.
