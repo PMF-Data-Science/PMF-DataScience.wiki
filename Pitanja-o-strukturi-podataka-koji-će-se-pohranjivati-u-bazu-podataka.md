@@ -1,7 +1,7 @@
 Imali smo diskusiju na temu "Struktura podataka koja će se pohranjivati u bazu podataka".
 
 Temu smo pronašli na web stranici sa postavljenim pitanjem [Postoje li pitanja o strukturiranju podataka za pohranu u bazama podataka/spremištima/xxxx sustavima?](https://datascience.meta.stackexchange.com/questions/1/are-questions-about-structuring-data-for-storage-in-databases-repositories-xxxx)
-koja nam predstavlja forum pod nazivom Data Science Stack Exchange, a sličan je nešto popularnijem forumu Stack Overflow pod vodstvom iste organizacije Stack Exchange.   
+koja nam predstavlja forum pod nazivom Data Science Stack Exchange, a sličan je nešto popularnijem forumu [Stack Overflow](https://stackoverflow.com/) pod vodstvom iste organizacije [Stack Exchange](https://stackexchange.com/).   
 
 <br>
 
