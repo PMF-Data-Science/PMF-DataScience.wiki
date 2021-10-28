@@ -1,4 +1,4 @@
-# Sažetak diskusije#1
+# Sažetak diskusije #1
 
 Imali smo diskusiju na temu "Struktura podataka koja će se pohranjivati u bazu podataka".
 
