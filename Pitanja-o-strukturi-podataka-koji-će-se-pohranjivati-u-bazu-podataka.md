@@ -1,3 +1,5 @@
+# Sažetak diskusije#1
+
 Imali smo diskusiju na temu "Struktura podataka koja će se pohranjivati u bazu podataka".
 
 Temu smo pronašli na web stranici sa postavljenim pitanjem [Postoje li pitanja o strukturiranju podataka za pohranu u bazama podataka/spremištima/xxxx sustavima?](https://datascience.meta.stackexchange.com/questions/1/are-questions-about-structuring-data-for-storage-in-databases-repositories-xxxx)
