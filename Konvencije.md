@@ -1,5 +1,6 @@
-# Imenovanje
-## Konstante
+# Pisanje koda
+## Imenovanje
+### Konstante
 * Velikim slovima
 * Koristiti imenice i pridjeve kod imenovanja
 * Riječi odvojene donjom povlakom tj. _underscore_ znakom `_`
@@ -7,7 +8,7 @@
 
 Primjer: `DAYS_IN_WEEK = 7`
 
-## Varijable
+### Varijable
 * Malim slovima
 * Koristiti imenice i pridjeve kod imenovanja
 * Riječi odvojene donjom povlakom tj. _underscore_ znakom `_`
@@ -15,7 +16,7 @@ Primjer: `DAYS_IN_WEEK = 7`
 
 Primjer: `rectangle_area = 100`
 
-## Funkcije
+### Funkcije
 * Malim slovima
 * Riječi odvojene donjom povlakom tj. _underscore_ znakom `_`
 * Prva riječ glagol koji opisuje što funkcija radi
@@ -23,7 +24,7 @@ Primjer: `rectangle_area = 100`
 
 Primjer: `def get_area(a, b)`, `is_round(shape)`
 
-## Klase
+### Klase
 * Velikim početnim slovom riječi
 * Riječi se nadovezuju jedna na drugu i nemaju razmaka između sebe
 * Koristiti imenice i pridjeve kod imenovanja
@@ -34,7 +35,7 @@ Primjer: `def get_area(a, b)`, `is_round(shape)`
 
 Primjer: `WordTransformator`, `ImageProcessor`, `PoliceOfficer`, `Employee`
 
-## Python moduli
+### Python moduli
 * Isto pravilo kao i za imenovanje varijabli
 
 Primjer: `arithmetic`, `tests`
@@ -43,3 +44,14 @@ Primjer: `arithmetic`, `tests`
 * Kod imenovanja apstrakcija u kodu, pripazite da ne koristite ime/naziv te apstrakcije u imenu.
 
 Primjeri loših/redundantnih imena: `PI_CONSTANT`, `person_id_variable`, `arithmetic_module`, `get_area_function`, `PersonClass`
+
+# git
+## Imenovanje grana
+### Napomena
+
+Imenujte grane tako da im ime bude što specifičnije. Može se dogoditi da netko uzme isto ime kao i vi, ako nije bilo dovoljno specifično i slučajno pobriše vaš rad svojim izmjenama.
+
+Dobro ime bi bilo:
+`mjevtic/update-sum-function`
+
+Zašto? Prvi dio govori nam o autoru grane. Drugi dio opisuje značajku/izmjene koje su temeljni razlog postojanja grane. Dogovorit ćemo se da ćemo odvajati ta dva dijela znakom `/` kao u primjeru.
