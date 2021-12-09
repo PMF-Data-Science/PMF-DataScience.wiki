@@ -18,4 +18,4 @@
 
 > Razlog zbog čega se koristi umjetna inteligencija u opće svrhe (npr. reklame na Internetu)?
 > > Zbog marketinga, zarade, novca općenito.
-> > Ulaganje u primjenu umjetne inteligencije većinom proizlazi iz zarade.
+> > Ulaganje u primjenu umjetne inteligencije većinom proizlazi iz dobiti (financijske ili neke druge).
