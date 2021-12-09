@@ -8,8 +8,8 @@
 > > Python bilježnice
 > > Kolačiće (Cookies)
 > > > Interakcije s kolačićima
-> > > > Prihvatim, idem dalje...
-> > > > Prihvatim samo obvezne
+> > > 1. Prihvatim, idem dalje...
+> > > 2. Prihvatim samo obvezne
 > > Svoju trenutnu lokaciju
 > > Broj posjeta
 
