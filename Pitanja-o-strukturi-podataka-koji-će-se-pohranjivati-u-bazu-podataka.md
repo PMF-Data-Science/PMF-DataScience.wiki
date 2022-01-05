@@ -8,7 +8,11 @@ koja nam predstavlja forum pod nazivom Data Science Stack Exchange, a sličan je
 <br>
 
 Uočili smo da je postavljeno pitanje objavljeno prije 7 godina i potiče nas da preispitamo pojmove depriciranja i aktualne tehnologije te automatiziranja. Iz toga se postavlja pitanje što je bilo jučer, što je danas, a što će biti sutra?  
-> Zato je diskusiji bitno pristupiti s oprezom i navedene odgovore od prije 7 godina temeljito provjeriti uz vezane dokumentacije navedenih tehnologija. Time dolazimo od kalkuliranja dobivenog znanja i uloženog vremena za dobiveni zadatak uz koji je vezana diskusija.    
+> Zato je diskusiji bitno pristupiti s oprezom i navedene odgovore od prije 7 godina temeljito provjeriti uz vezane dokumentacije navedenih tehnologija. Time dolazimo od kalkuliranja dobivenog znanja i uloženog vremena za dobiveni zadatak uz koji je vezana diskusija.
+
+<br>
+
+Dodatak: po odgovorima i komentarima uočeno je da je pitanje zapravo postavljeno na krivom mjestu, odnosno pod krivim tagom.    
 
 <br>
 Prilikom pripreme za diskusiju pojavili su se nepoznati pojmovi, a to su:  Data Pool, indeksiranje, ElasticSearch, Storage Scheme, Data Warehouse i particioniranje.
@@ -17,6 +21,10 @@ Kroz glavno pitanje ove diskusije smo tangencijalno učili. Kad bi naišli na ne
 > Efektivno smo naišli na problem koji je trebalo raspraviti sa PM-om kako ne bi tratili vrijeme na istraživanje pojmova koji nisu vezani uz projekt.  
 
   
+<br>
+
+Dodatak: nepoznat izraz je i _source field (source field).
+
 <br>
   
 Razgovarali smo o tome kako se spremaju podaci, preko baze podataka ili datoteke, također i preko medija to jest hardvera gdje imamo opciju za spremanje na Cloud ili lokalno.
