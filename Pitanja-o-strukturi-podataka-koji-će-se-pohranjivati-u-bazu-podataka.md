@@ -12,7 +12,7 @@ Uočili smo da je postavljeno pitanje objavljeno prije 7 godina i potiče nas da
 
 <br>
 
-Dodatak: po odgovorima i komentarima uočeno je da je pitanje zapravo postavljeno na krivom mjestu, odnosno pod krivim tagom.    
+Po odgovorima i komentarima uočeno je da je pitanje zapravo postavljeno na krivom mjestu, odnosno pod krivim tagom.    
 
 <br>
 Prilikom pripreme za diskusiju pojavili su se nepoznati pojmovi, a to su:  Data Pool, indeksiranje, ElasticSearch, Storage Scheme, Data Warehouse i particioniranje.
@@ -23,7 +23,7 @@ Kroz glavno pitanje ove diskusije smo tangencijalno učili. Kad bi naišli na ne
   
 <br>
 
-Dodatak: nepoznat izraz je i _source field (source field).
+Nepoznat izraz je i _source field (source field).
 
 <br>
   
